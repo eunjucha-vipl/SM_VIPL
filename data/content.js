@@ -237,7 +237,10 @@ window.SITE = {
             venue: "European Conference on Computer Vision (ECCV), 2026",
             areas: ["Generative Models", "Visual Understanding & Reasoning", "Efficient AI"],
             image: "pub/sav2v.png",
-            links: []
+            links: [
+              { label: "paper", url: "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7569.pdf" },
+              { label: "project", url: "https://parksoobin1219.github.io/SA-V2V/"}
+            ]
           },
           {
             title: "MCLC: Measurement-Consistent Langevin Corrector for Stabilizing " +
