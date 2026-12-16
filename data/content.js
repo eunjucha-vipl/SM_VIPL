@@ -720,7 +720,7 @@ window.SITE = {
         term: "2026 Fall",
         level: "Undergraduate",
         description:
-          "Fundamental concepts of linear algebra, including vector and matrix operations and their applications in engineering, signal processing, and artificial intelligence."
+          "Fundamental concepts of linear algebra, including vector and matrix operations, and their applications in engineering, signal processing, and artificial intelligence."
       },
       {
         code: "21105872",
