@@ -783,6 +783,7 @@ window.SITE = {
     intro:
       "A collection of moments from conferences, seminars, academic events, and life beyond the lab.",
     items: [
+      { src:["photos/2026_eccv3.jpg", "photos/2026_eccv.jpg", "photos/2026_eccv2.jpg"], caption: "2026 ECCV" },
       { src:["photos/2026_kccv_2.jpg", "photos/2026_KCCV.jpg"], caption: "2026 KCCV" },
       { src: ["photos/2026_picnic.jpg"], caption: "2026 PICNIC" },
       { src: ["photos/2025_kccv.jpg", "photos/2025_kccv_2.jpg"], caption: "2025 KCCV" },
