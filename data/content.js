@@ -116,6 +116,7 @@ window.SITE = {
     //   **별표 두 개** 로 감싸면 굵게 표시됩니다.  예: **CVPR 2026**
     // -------------------------------------------------------------------------
     news: [
+      { date: "12/05/2026", text: "**Seohyeon** won the **Silver Award** at the 2026 IEEE Seoul Section Student Paper Contest! Congrats! 👏" },
       { date: "09/01/2026", text: "**Eunbi** joined VIPL! Welcome! 🎉" },
       { date: "06/18/2026", text: "One paper has been accepted to **ECCV 2026**!" },
       { date: "06/05/2026", text: "**Soobin** and **Seohyeon** won AI SeoulTech Scholarship! Congrats! 👏" },
