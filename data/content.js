@@ -715,6 +715,14 @@ window.SITE = {
       "Courses taught at Sookmyung Women's University.",
     courses: [
       {
+        code: "21105819",
+        title: "Introduction to Linear Algebra for Electrical Engineering",
+        term: "2026 Fall",
+        level: "Undergraduate",
+        description:
+          "Fundamental concepts of linear algebra, including vector and matrix operations and their applications in engineering, signal processing, and artificial intelligence."
+      },
+      {
         code: "21105872",
         title: "Advanced Artificial Intelligence",
         term: "2026 Spring",
@@ -725,7 +733,7 @@ window.SITE = {
       {
         code: "21105412",
         title: "Deep Generative Models",
-        term: "2024 Fall, 2025 Fall",
+        term: "2024 Fall, 2025 Fall, 2026 Fall",
         level: "Graduate",
         description:
           "Foundations and recent advances in generative models, including VAEs, GANs, autoregressive models, and diffusion models."
@@ -765,7 +773,7 @@ window.SITE = {
       {
         code: "21102968",
         title: "Discrete-time Signal Processing",
-        term: "2022 Fall, 2023 Fall, 2025 Fall",
+        term: "2022 Fall, 2023 Fall, 2025 Fall, 2026 Fall",
         level: "Undergraduate",
         description:
           "Fundamental concepts of discrete-time signals and systems, including sampling, transforms, and filtering."
